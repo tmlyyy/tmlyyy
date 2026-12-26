@@ -49,6 +49,10 @@ Exploring and sharing practical applications of generative AI for learning and e
 
 <h3>✦ Featured projects</h3>
 
+<p>📁 <strong><a href="https://github.com/tmlyyy/c-lab">C Lab ↗</a></strong> · <a href="https://c-lab-tmlyyy.thvics22.workers.dev/">Try it ↗</a><br/>
+<sub>C · WebAssembly · LLVM · JavaScript</sub><br/>
+Practice C in your browser with 50 exercises, bilingual guides and instant feedback.</p>
+
 <p>📁 <strong><a href="https://github.com/tmlyyy/Fly-in">Fly-in ↗</a></strong><br/>
 <sub>Python · Dijkstra · A* · HTML visualization</sub><br/>
 Multi-drone routing with zone and connection capacity constraints.</p>
